@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gratitud — Support</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  :root {
+    --bg: #191212;
+    --surface: #241A1A;
+    --surface-2: #2F2222;
+    --line: rgba(255,255,255,0.10);
+    --text-primary: #FFFFFF;
+    --text-secondary: rgba(255,255,255,0.62);
+    --text-tertiary: rgba(255,255,255,0.42);
+    --accent: #D98B6B;
+    --accent-text: #D98B6B;
+    --accent-ink: #191212;
+    --font-display: 'Literata', ui-serif, Georgia, serif;
+    --font-body: ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'Space Mono', ui-monospace, 'SF Mono', monospace;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page { max-width: 700px; margin: 0 auto; padding: 64px 24px 96px; }
+
+  .top { display: flex; align-items: center; gap: 12px; margin-bottom: 48px; }
+  .top svg { width: 34px; height: 34px; flex-shrink: 0; }
+  .brand-name { font-family: var(--font-display); font-weight: 600; font-size: 17px; letter-spacing: -0.01em; }
+
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-tertiary);
+    margin: 0 0 10px;
+  }
+  h1 {
+    font-family: var(--font-display);
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.1;
+    margin: 0 0 14px;
+    text-wrap: balance;
+  }
+  .lede {
+    font-size: 16.5px;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    max-width: 56ch;
+    margin: 0 0 40px;
+  }
+
+  .contact-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 24px 26px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 56px;
+  }
+  .contact-card .label {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-tertiary);
+    margin: 0 0 6px;
+  }
+  .contact-card .email { font-size: 19px; font-weight: 700; letter-spacing: -0.01em; }
+  .contact-card a.button {
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-decoration: none;
+    background: var(--accent);
+    color: var(--accent-ink);
+    padding: 12px 20px;
+    border-radius: 10px;
+    white-space: nowrap;
+  }
+
+  h2 {
+    font-family: var(--font-display);
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 0 0 22px;
+  }
+
+  .faq { display: flex; flex-direction: column; gap: 2px; margin-bottom: 56px; }
+  details {
+    border-bottom: 1px solid var(--line);
+    padding: 18px 0;
+  }
+  details:first-child { border-top: 1px solid var(--line); }
+  summary {
+    cursor: pointer;
+    font-size: 15.5px;
+    font-weight: 700;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary .icon {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-tertiary);
+    font-size: 18px;
+    transition: transform 0.15s ease;
+  }
+  details[open] summary .icon { transform: rotate(45deg); }
+  details p {
+    margin: 12px 0 0;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    max-width: 58ch;
+  }
+  details a { color: var(--accent-text); }
+
+  .links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .links a {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 2px;
+  }
+  .links a:hover { color: var(--accent-text); border-color: currentColor; }
+
+  footer {
+    margin-top: 64px;
+    padding-top: 28px;
+    border-top: 1px solid var(--line);
+  }
+  footer p { margin: 0; font-size: 13px; color: var(--text-tertiary); }
+</style>
+</head>
+<body>
+
+<div class="page">
+  <div class="top">
+    <svg viewBox="0 0 100 100" role="img" aria-label="Gratitud">
+      <circle cx="50" cy="38" r="21" fill="var(--accent)" stroke="var(--bg)" stroke-width="3"/>
+      <circle cx="34" cy="60" r="21" fill="var(--accent)" stroke="var(--bg)" stroke-width="3"/>
+      <circle cx="66" cy="60" r="21" fill="var(--accent)" stroke="var(--bg)" stroke-width="3"/>
+    </svg>
+    <span class="brand-name">Gratitud</span>
+  </div>
+
+  <p class="eyebrow">Soporte</p>
+  <h1>¿En qué podemos ayudarte?</h1>
+  <p class="lede">Gratitud es un micro-diario de gratitud sencillo, sin cuentas ni complicaciones. Si algo no funciona como esperas o tienes una pregunta, escríbenos.</p>
+
+  <div class="contact-card">
+    <div>
+      <p class="label">Escríbenos</p>
+      <p class="email">vilchi78deia@gmail.com</p>
+    </div>
+    <a class="button" href="mailto:vilchi78deia@gmail.com?subject=Gratitud%20-%20Soporte">Enviar email</a>
+  </div>
+
+  <h2>Preguntas frecuentes</h2>
+  <div class="faq">
+    <details open>
+      <summary>¿Se pierden mis entradas si borro la app?<span class="icon">+</span></summary>
+      <p>Sí. Todo lo que escribes se guarda solo en tu iPhone, así que desinstalar la app elimina también tus entradas.</p>
+    </details>
+    <details>
+      <summary>¿Por qué no hay racha de días consecutivos?<span class="icon">+</span></summary>
+      <p>Es una decisión a propósito. Gratitud no lleva racha ni ningún contador que te haga sentir mal si un día no escribes — queremos que sea un momento libre, no un reto que cumplir.</p>
+    </details>
+    <details>
+      <summary>¿Cómo cambio el idioma de la app?<span class="icon">+</span></summary>
+      <p>Ve a la pestaña Ajustes y toca "Español" o "English" en la sección Idioma. El cambio se aplica al instante en toda la app.</p>
+    </details>
+    <details>
+      <summary>¿La app usa lo que escribo para mostrarme anuncios?<span class="icon">+</span></summary>
+      <p>No. El único anuncio de la app (siempre opcional, para desbloquear el resumen mensual) nunca usa el contenido de tus entradas. Puedes leer el detalle completo en la <a href="./privacy.html">política de privacidad</a>.</p>
+    </details>
+    <details>
+      <summary>¿Cómo borro una entrada concreta?<span class="icon">+</span></summary>
+      <p>Ve a la pestaña Historial, toca el día que quieras y pulsa "Eliminar este día" en la parte inferior de su detalle.</p>
+    </details>
+    <details>
+      <summary>¿Cómo borro todos mis datos de una vez?<span class="icon">+</span></summary>
+      <p>Ve a Ajustes y toca "Borrar todos los datos", al final de la pantalla.</p>
+    </details>
+  </div>
+
+  <h2>Más información</h2>
+  <div class="links">
+    <a href="./privacy.html">Política de privacidad</a>
+    <a href="mailto:vilchi78deia@gmail.com">Contacto por email</a>
+  </div>
+
+  <footer>
+    <p>Gratitud — David Vílchez Sánchez</p>
+  </footer>
+</div>
+
+</body>
+</html>

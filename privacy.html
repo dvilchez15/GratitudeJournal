@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gratitude Journal — Privacy Policy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  :root {
+    --bg: #191212;
+    --surface: #241A1A;
+    --surface-2: #2F2222;
+    --line: rgba(255,255,255,0.10);
+    --text-primary: #FFFFFF;
+    --text-secondary: rgba(255,255,255,0.62);
+    --text-tertiary: rgba(255,255,255,0.42);
+    --accent: #D98B6B;
+    --accent-text: #D98B6B;
+    --accent-ink: #191212;
+    --font-display: 'Literata', ui-serif, Georgia, serif;
+    --font-body: ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'Space Mono', ui-monospace, 'SF Mono', monospace;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+  .top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 56px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .brand svg { width: 34px; height: 34px; flex-shrink: 0; }
+  .brand-name {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 17px;
+    letter-spacing: -0.01em;
+  }
+  .lang-switch {
+    display: flex;
+    gap: 4px;
+    background: var(--surface-2);
+    border-radius: 10px;
+    padding: 4px;
+  }
+  .lang-switch button {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    padding: 7px 14px;
+    border-radius: 7px;
+    cursor: pointer;
+  }
+  .lang-switch button.active {
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+  .lang-switch button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-tertiary);
+    margin: 0 0 10px;
+  }
+  h1 {
+    font-family: var(--font-display);
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.1;
+    margin: 0 0 12px;
+    text-wrap: balance;
+  }
+  .updated {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--text-tertiary);
+    margin: 0 0 48px;
+  }
+
+  section { margin-bottom: 40px; }
+  h2 {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    font-family: var(--font-display);
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 0 0 14px;
+  }
+  h2 .n {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--accent-text);
+    flex-shrink: 0;
+  }
+  p {
+    max-width: 62ch;
+    font-size: 15.5px;
+    line-height: 1.65;
+    color: var(--text-secondary);
+    margin: 0 0 14px;
+  }
+  p:last-child { margin-bottom: 0; }
+  strong { color: var(--text-primary); font-weight: 700; }
+  a { color: var(--accent-text); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 2px; }
+  a:hover { text-decoration-color: currentColor; }
+
+  ul { margin: 0 0 14px; padding-left: 0; list-style: none; max-width: 62ch; }
+  li {
+    position: relative;
+    padding-left: 20px;
+    font-size: 15.5px;
+    line-height: 1.65;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  li strong { display: inline; }
+
+  .callout {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 20px;
+    margin: 16px 0;
+  }
+  .callout p { margin: 0; max-width: none; }
+  .callout .label {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent-text);
+    margin: 0 0 6px;
+  }
+
+  footer {
+    margin-top: 64px;
+    padding-top: 28px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  footer p { margin: 0; font-size: 13px; color: var(--text-tertiary); }
+  footer a { color: var(--text-tertiary); text-decoration: none; font-family: var(--font-mono); font-size: 12.5px; }
+  footer a:hover { color: var(--accent-text); }
+
+  [data-lang="en"] { display: none; }
+  [data-lang="es"] { display: block; }
+  body.lang-en [data-lang="es"] { display: none; }
+  body.lang-en [data-lang="en"] { display: block; }
+</style>
+</head>
+<body>
+
+<div class="page">
+  <div class="top">
+    <div class="brand">
+      <svg viewBox="0 0 100 100" role="img" aria-label="Gratitud">
+        <circle cx="50" cy="38" r="21" fill="var(--accent)" stroke="var(--bg)" stroke-width="3"/>
+        <circle cx="34" cy="60" r="21" fill="var(--accent)" stroke="var(--bg)" stroke-width="3"/>
+        <circle cx="66" cy="60" r="21" fill="var(--accent)" stroke="var(--bg)" stroke-width="3"/>
+      </svg>
+      <span class="brand-name">Gratitud</span>
+    </div>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" class="active" data-set-lang="es">ES</button>
+      <button type="button" data-set-lang="en">EN</button>
+    </div>
+  </div>
+
+  <div data-lang="es">
+    <p class="eyebrow">Legal</p>
+    <h1>Política de privacidad</h1>
+    <p class="updated">Última actualización: 7 de septiembre de 2026</p>
+
+    <section>
+      <p>Gratitud es un micro-diario de gratitud: cada día escribes 3 cosas cortas por las que estás agradecido. Esta página explica, en términos sencillos, qué datos maneja la app, dónde viven y qué control tienes sobre ellos.</p>
+      <div class="callout">
+        <p class="label">En una frase</p>
+        <p>Todo lo que escribes se guarda únicamente en tu iPhone. Gratitud no tiene servidores propios, no vende datos y no usa lo que escribes para elegir qué anuncio ves.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="n">01</span>Qué datos gestiona la app</h2>
+      <p>Al usar Gratitud, la app guarda:</p>
+      <ul>
+        <li><strong>Tus entradas de gratitud</strong> — las 3 líneas que escribes cada día, junto con la fecha.</li>
+        <li><strong>Preferencias de recordatorio e idioma</strong> — la hora a la que quieres recibir el aviso diario, y si prefieres la app en español o en inglés.</li>
+      </ul>
+      <p>Todo esto se guarda con SwiftData, el sistema de almacenamiento de Apple, <strong>exclusivamente en tu dispositivo</strong>. Gratitud no tiene ninguna cuenta de usuario ni backend propio: nadie en Vilchi ni en ninguna otra parte puede ver lo que escribes salvo tú.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">02</span>Publicidad</h2>
+      <p>Una función opcional — el resumen mensual compartible — se desbloquea viendo un anuncio en vídeo, en lugar de mediante un pago. Queremos ser claros sobre esto:</p>
+      <ul>
+        <li>Ver un anuncio es <strong>siempre opcional</strong> — el resto de la app (escribir y leer tus entradas) funciona igual sin hacerlo.</li>
+        <li>El proveedor de anuncios (Google AdMob) puede recibir un identificador de tu dispositivo con fines publicitarios, sujeto al permiso de seguimiento de Apple (App Tracking Transparency), que se te pedirá explícitamente si aplica.</li>
+        <li><strong>Lo que escribes nunca se comparte con el proveedor de anuncios</strong>, ni se usa para elegir qué anuncio ves. Los anuncios no están relacionados con el contenido de tus entradas.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="n">03</span>Qué NO hacemos</h2>
+      <ul>
+        <li>No vendemos ni alquilamos tus datos a terceros.</li>
+        <li>No usamos lo que escribes para publicidad ni para elaborar perfiles.</li>
+        <li>No tenemos herramientas de analítica ni de seguimiento propias dentro de la app.</li>
+        <li>No exigimos crear una cuenta para usar Gratitud.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="n">04</span>Tus opciones</h2>
+      <p>Puedes borrar una entrada concreta desde su detalle en <strong>Historial</strong>, o borrar todos tus datos de una vez desde <strong>Ajustes → Borrar todos los datos</strong>. Desinstalar Gratitud de tu dispositivo también elimina todo lo que hubiera guardado.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">05</span>Menores de edad</h2>
+      <p>Gratitud no está dirigida a menores de 13 años y no recopilamos deliberadamente datos de menores.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">06</span>Cambios en esta política</h2>
+      <p>Si actualizamos esta política, cambiaremos la fecha de "última actualización" en la parte superior de esta página. Te recomendamos revisarla de vez en cuando.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">07</span>Contacto</h2>
+      <p>Si tienes cualquier duda sobre tu privacidad o estos datos, escribe a <a href="mailto:vilchi78deia@gmail.com">vilchi78deia@gmail.com</a>.</p>
+    </section>
+  </div>
+
+  <div data-lang="en">
+    <p class="eyebrow">Legal</p>
+    <h1>Privacy policy</h1>
+    <p class="updated">Last updated: September 7, 2026</p>
+
+    <section>
+      <p>Gratitude Journal is a micro gratitude journal: every day you write 3 short things you're grateful for. This page explains, in plain terms, what data the app handles, where it lives, and what control you have over it.</p>
+      <div class="callout">
+        <p class="label">In one sentence</p>
+        <p>Everything you write is stored only on your iPhone. Gratitude Journal has no servers of its own, doesn't sell data, and never uses what you write to choose which ad you see.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="n">01</span>What data the app handles</h2>
+      <p>While using Gratitude Journal, the app stores:</p>
+      <ul>
+        <li><strong>Your gratitude entries</strong> — the 3 lines you write each day, along with the date.</li>
+        <li><strong>Reminder and language preferences</strong> — the time you'd like to get the daily nudge, and whether you prefer the app in Spanish or English.</li>
+      </ul>
+      <p>All of this is stored with SwiftData, Apple's on-device storage framework, <strong>exclusively on your device</strong>. Gratitude Journal has no user account and no backend of its own: nobody at Vilchi, or anywhere else, can see what you write except you.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">02</span>Advertising</h2>
+      <p>One optional feature — the shareable monthly recap — unlocks by watching a short video ad instead of a payment. To be clear about this:</p>
+      <ul>
+        <li>Watching an ad is <strong>always optional</strong> — the rest of the app (writing and reading your entries) works the same without it.</li>
+        <li>The ad provider (Google AdMob) may receive a device identifier for advertising purposes, subject to Apple's App Tracking Transparency permission, which you'll be asked for explicitly where applicable.</li>
+        <li><strong>What you write is never shared with the ad provider</strong>, and is never used to choose which ad you see. Ads are unrelated to the content of your entries.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="n">03</span>What we don't do</h2>
+      <ul>
+        <li>We don't sell or rent your data to third parties.</li>
+        <li>We don't use what you write for advertising or profiling.</li>
+        <li>We don't have our own analytics or tracking tools inside the app.</li>
+        <li>We don't require an account to use Gratitude Journal.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="n">04</span>Your choices</h2>
+      <p>You can delete a single entry from its detail view in <strong>History</strong>, or delete all your data at once from <strong>Settings → Delete all data</strong>. Uninstalling Gratitude Journal from your device also removes anything it had stored.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">05</span>Children</h2>
+      <p>Gratitude Journal is not directed at children under 13, and we don't knowingly collect data from children.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">06</span>Changes to this policy</h2>
+      <p>If we update this policy, we'll change the "last updated" date at the top of this page. We recommend checking back occasionally.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">07</span>Contact</h2>
+      <p>If you have any questions about your privacy or this data, write to <a href="mailto:vilchi78deia@gmail.com">vilchi78deia@gmail.com</a>.</p>
+    </section>
+  </div>
+
+  <footer>
+    <p>Gratitud — David Vílchez Sánchez</p>
+    <a href="mailto:vilchi78deia@gmail.com">vilchi78deia@gmail.com</a>
+  </footer>
+</div>
+
+<script>
+  document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var lang = btn.getAttribute('data-set-lang');
+      document.body.classList.toggle('lang-en', lang === 'en');
+      document.querySelectorAll('.lang-switch button').forEach(function (b) {
+        b.classList.toggle('active', b === btn);
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
